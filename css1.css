@@ -1,0 +1,57 @@
+
+    body {
+  margin: 0;
+}
+.BigBox {
+  margin: 30px 40px;
+  width: 550px;
+  height: 550px;
+  background-color: steelblue;
+  border: 1px solid black;
+  position: relative;
+}
+.BigBox pre {
+  position: reative;
+  margin-left: 35px;
+  margin-top: -80px;
+  font-size: 50px;
+}
+
+.LittleBox {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  background-color: pink;
+  border: 1px solid black;
+  margin-left: 250px;
+  margin-top: 80px;
+}
+.pink_circle {
+  background-color: rgb(175, 12, 12);
+  border-radius: 50%;
+  height: 60px; width: 60px;
+  position: absolute;
+  margin-left: 100px; margin-top: -20px;
+}
+
+.green_circle{
+  height: 40px; width: 40px; background-color: green;
+  border-radius: 50%;
+  margin-left: 150px; margin-top: 50px;
+  position: absolute;
+}
+
+.LittleBox span {
+  background-color: blue;
+  padding: 6px;
+  margin-top: -165px;
+  margin-left: 40px;
+  position: absolute;
+}
+
+.image{
+  width: 90px; height: 90px; 
+  border-radius: 50%;
+  margin-left: 130px; margin-top: 130px;
+}
+    

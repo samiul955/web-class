@@ -1,0 +1,67 @@
+form{
+    background-color: aliceblue;
+    width: 400px;
+    padding: auto;
+    margin: auto;
+    padding: 30px 40px;
+    box-sizing: border-box;
+    min-height: 100vh;
+}
+body{
+    background-color: aquamarine;
+    margin: 0px;
+
+}
+
+#username{
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 4px;
+  border-radius: 6px;
+  margin-top: 10px;
+  margin-bottom: 7px;
+  font-family: Arial;
+  font: bold;
+
+}
+#password{
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 4px;
+  border-radius: 6px;
+    margin-top: 10px;
+  margin-bottom: 7px;
+}
+#bday{
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 4px;
+  border-radius: 6px;
+    margin-top: 10px;
+  margin-bottom: 7px;
+}
+#phone{
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 4px;
+  border-radius: 6px;
+    margin-top: 10px;
+  margin-bottom: 7px;
+}
+.check{
+  background-color: gray;
+  width: 50px;
+  height: 30px;
+  border-radius: 50px;
+  position: relative;
+  display: inline-block;}
+.c{
+  background-color: white;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  left: 1px;
+  top: 2px;
+  position: absolute;
+  cursor: pointer;
+}

@@ -1,0 +1,79 @@
+/*YouTube button*/
+.you{
+    background-color: #a60000;
+    color: white;
+    border: none;
+    padding-left: 20px;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    margin-left: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+    border-radius: 5px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.35);
+    vertical-align: top;
+}
+.you:hover{
+    opacity: 0.7;
+}
+.you:active{
+    opacity: 0.5;
+}
+/*Join button*/
+.join{
+    background-color: white;
+    vertical-align: top;
+    border-radius: 2px;
+    color: #1b90ee;
+    border-style: solid;
+    border-color: #1b90ee ;
+    cursor: pointer;
+    padding-left: 20px;
+    padding-top: 9px;
+    padding-right: 20px;
+    padding-bottom: 9px;
+    margin-left: 20px;
+    margin-top: 10px;
+    transition: background-color 1s,color 1s, opacity 1s;
+    border-radius: 4px;
+    transition: opacity 0.15s;
+}
+.join:hover{
+    background-color:#1b90ee;
+    color: white;
+}
+.join:active{
+    opacity:0.7;
+}
+/*tweet button*/
+.tweet{
+    background-color:  #1b90ee;
+    vertical-align: top;
+    border-radius: 20px;
+    color: #ffffeb;
+    border-style: solid;
+    padding-left: 20px;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    margin-left: 20px;
+    border: none;
+    margin-top: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: box-shadow 0.15s;
+    transition: opacity 0.11s;
+}
+
+.tweet:hover{
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.15);
+    opacity: 0.8;
+}
+.tweet:active{
+
+    opacity: 0.5;
+
+}
